@@ -10,3 +10,7 @@ _ Explicar o resaltar puntos claves y ventajas de la solución.
 -> Carpeta 1
 --> Sub Carpeta 2
 -> Carpeta 2
+
+```bash
+git clone
+```
